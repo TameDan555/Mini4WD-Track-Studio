@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "geometryVersion": 2,
+  "cadRevision": 1,
+  "meta": {
+    "name": "闪电与幻影试跑",
+    "createdAt": "2026-12-26T11:03:08.671Z",
+    "updatedAt": "2026-12-26T11:03:08.671Z"
+  },
+  "layout": {
+    "unit": "meters",
+    "coordinateSystem": "x-right-y-up"
+  },
+  "room": {
+    "mode": "auto",
+    "width": 6,
+    "height": 4,
+    "gridSize": 0.25
+  },
+  "laneStandard": 5,
+  "customDefinitions": [],
+  "pieces": [
+    {
+      "id": "p0",
+      "definitionId": "start",
+      "laneStandard": 5,
+      "x": 0,
+      "y": 0.6,
+      "rotation": 0,
+      "color": "#ebe8e3"
+    },
+    {
+      "id": "p1",
+      "definitionId": "phantomChanger",
+      "laneStandard": 5,
+      "x": 1.6804999999999999,
+      "y": 0,
+      "rotation": 0,
+      "color": "#ebe8e3"
+    },
+    {
+      "id": "p2",
+      "definitionId": "lightning120",
+      "laneStandard": 5,
+      "x": -1.1102230246251565e-16,
+      "y": -0.5999999999999999,
+      "rotation": 180,
+      "color": "#ebe8e3"
+    },
+    {
+      "id": "p3",
+      "definitionId": "corner90",
+      "laneStandard": 5,
+      "x": -1.0495,
+      "y": -0.44949999999999973,
+      "rotation": 270,
+      "color": "#ebe8e3"
+    },
+    {
+      "id": "p4",
+      "definitionId": "corner90",
+      "laneStandard": 5,
+      "x": -1.0494999999999999,
+      "y": 0.4495000000000003,
+      "rotation": 180,
+      "color": "#ebe8e3"
+    }
+  ],
+  "direction": "cw"
+}
